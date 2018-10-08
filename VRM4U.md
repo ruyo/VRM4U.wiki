@@ -10,8 +10,8 @@ VRMファイルをドラッグ＆ドロップしてください。
 
 
 ### 注意
-データのご利用の際はVRMに含まれているライセンス情報をご確認ください
-
+- インポートするとContentBrowser上にアセットが複数展開されますが、エクスプローラ上では1ファイルです。ファイル操作時はご注意ください。
+- アセットのご利用の際はVRMに含まれているライセンス情報をご確認ください
 
 モデルデータはVRoid Studio v0.2.13で出力しました。https://vroid.pixiv.net/
 ![1](https://github.com/ruyo/VRM4U/wiki/images/sample1.png)
