@@ -3,7 +3,7 @@ UE4上でVRMファイルを**動的**に読むことを目指しているプラ�
 補助機能としてアセットの保存が可能です。
   
 ## セットアップ
-ファイルを　MyGame/Plugins/VRM4U/ などとなるように配置してください。
+ファイルを　MyGame/Plugins/VRM4U/ のように配置してください。
 
 ## 使い方
 VRMファイルをドラッグ＆ドロップしてください。
@@ -20,3 +20,17 @@ VRMファイルをドラッグ＆ドロップしてください。
 
 モデルデータはこちらからお借りしました。http://3d.nicovideo.jp/works/td32797
 ![2](https://github.com/ruyo/VRM4U/wiki/images/sample2.png)
+
+## リンク
+* VRM
+    *  https://dwango.github.io/vrm/
+* モデルローダ
+    * http://www.assimp.org/
+
+## （作業メモ）今後の予定
+* AnimBPを解決する。現状では動的読み込みモデルのIKを設定できない。
+* BlendShapeGroupを解決する。
+* PhysicsConstraintがグラフに表示されないのを修正する。揺れ骨が適当なのを改善する。
+* ライセンスをテキストデータとして取り込む。
+* ソースを公開しても恥ずかしくない状態にする。
+* プラグインリリース環境を整える。
