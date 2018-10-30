@@ -15,27 +15,23 @@ UE4上でVRMファイルを**動的**に読むことを目指しているプラ�
 
 モデルデータはVRoid Studio v0.2.13で出力しました。https://vroid.pixiv.net/
 ![1](https://github.com/ruyo/VRM4U/wiki/images/sample1.png)
-  
-  
 
 モデルデータはこちらからお借りしました。http://3d.nicovideo.jp/works/td32797
 ![2](https://github.com/ruyo/VRM4U/wiki/images/sample2.png)
 
 ## 使い方応用
 
-### 見栄えを変更したい
- - インポート時のベースマテリアルを変更したい
-     - VrmObjectListBPのアセットを差し替えてください。
- - MToonの見た目に近づけたい
-     - MToonActorを継承し、SkeletalMeshにメッシュをセットし、レベルに配置してください。
-     - 内部的にこちらのような処理が走ります → https://qiita.com/ruyo/items/ec082d81dea3033e1500
-     - 補足：ライトの影響を受けると、シェーディングがぼんやりします。気になる場合はマテリアルパラメータmtoon_LightColorAttenuation=1 としてください。
+### インポート時のベースマテリアルを変更したい
+ - VrmObjectListBPのアセットを差し替えてください。
+### MToonの見た目に近づけたい
+ - MToonActorを継承し、SkeletalMeshにメッシュをセットし、レベルに配置してください。
+ - 内部的にこちらのような処理が走ります → https://qiita.com/ruyo/items/ec082d81dea3033e1500
+ - 補足：ライトの影響を受けると、シェーディングがぼんやりします。気になる場合はマテリアルパラメータmtoon_LightColorAttenuation=1 としてください。
 
-### 最新バージョン以外でのUEで動作させたい
- - UE4.19については、プラグインをビルドしなおせば動作可能です。
-     - インポート時はデフォルトマテリアルが生成されます。
-     - 差し替える場合は下記画像を参考に、VrmObjectListを継承したBPを作成し、Settingsにセットしてください。
-     - マテリアルを再現する場合は、4.19と4.20のエディタを同時に開き、ノードエディタごしにコピー＆ペーストしてください。
+### 最新バージョン以外でのUEで動作させたい（暫定手順）
+ - UE4.19については、プラグインをビルドしなおせば動作可能です。インポート時にデフォルトマテリアルが生成されます。
+     - マテリアルを差し替える場合は下記画像を参考に、VrmObjectListを継承したBPを作成し、Settingsにセットしてください。
+     - アセットも移行したい場合は、4.19と4.20のエディタを同時に開き、ノードエディタごしにコピー＆ペーストしてください。
  - それ以前のバージョンは未サポートです。少々手直しすればインポート機能は対応可能… と思います。
 ![3](https://github.com/ruyo/VRM4U/wiki/images/materialsetting.png)
 
