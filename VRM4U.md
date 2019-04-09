@@ -2,8 +2,8 @@
 UE4上でVRMファイルを**動的**に読むことを目指しているプラグインです。  
 補助機能としてアセットの保存が可能です。
  - 環境
-    - UE4.19/UE4.20/UE4.21 のWindowsで動作します
-    - ソースからビルドすればAndroidで動作します。Macは未確認です。
+    - UE4.19/UE4.20/UE4.21/UE4.22 のWindowsで動作します
+    - ソースからビルドすればAndroidで動作します。
   
 ## セットアップ
 ファイルを　MyGame/Plugins/VRM4U/ のように配置してください。
@@ -15,7 +15,7 @@ UE4上でVRMファイルを**動的**に読むことを目指しているプラ�
 - インポートするとContentBrowser上にアセットが複数展開されますが、エクスプローラ上では1ファイルです。ファイル操作時はご注意ください。
 - アセットのご利用の際はVRMに含まれているライセンス情報をご確認ください
 
-モデルデータはVRoid Studio v0.3.0で出力しました。https://vroid.pixiv.net/
+モデルデータはVRoid Hubからお借りました。https://hub.vroid.com
 ![1](https://github.com/ruyo/VRM4U/wiki/images/sample1.png)
 
 モデルデータはこちらからお借りしました。http://3d.nicovideo.jp/works/td32797
@@ -23,10 +23,14 @@ UE4上でVRMファイルを**動的**に読むことを目指しているプラ�
 
 ## 使い方応用
 
+### まずはサンプルマップを参照ください
+ - 一通り使用例があります。
+ - VRM4UContent/Maps/VRM4U_sample.umap
+
 ### インポート時のベースマテリアルを変更したい
  - VrmObjectListBPのアセットを差し替えてください。
 ### MToonの見た目に近づけたい
- - MToonActorを継承し、SkeletalMeshにメッシュをセットし、レベルに配置してください。
+ - サンプルマップを参照し、MToonActor*を利用してください。
  - 内部的にこちらのような処理が走ります → https://qiita.com/ruyo/items/ec082d81dea3033e1500
  - 補足：ライトの影響を受けると、シェーディングがぼんやりします。気になる場合はマテリアルパラメータmtoon_LightColorAttenuation=1 としてください。
 
@@ -44,7 +48,5 @@ UE4上でVRMファイルを**動的**に読むことを目指しているプラ�
     * http://www.assimp.org/
 
 ## （作業メモ）今後の予定
-* AnimBPを解決する。現状では動的読み込みモデルのIKを設定できない。
-* PhysicsConstraintがグラフに表示されないのを修正する。揺れ骨が適当なのを改善する。
 * プラグインリリース環境を整える。
  
