@@ -4,6 +4,8 @@ UE4上でVRMファイルを**動的**に読むことを目指しているプラ�
  - 環境
     - UE4.19/UE4.20/UE4.21/UE4.22 のWindowsで動作します
     - ソースからビルドすればAndroidで動作します。
+ - 機能紹介のスライド
+     - https://speakerdeck.com/ruyo/vrm4u-ue4
   
 ## セットアップ
 ファイルを　MyGame/Plugins/VRM4U/ のように配置してください。
